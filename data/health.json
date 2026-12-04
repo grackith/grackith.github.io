@@ -1,63 +1,63 @@
 {
-  "updated": "2026-12-03T13:27:16+00:00",
+  "updated": "2026-12-04T19:43:39+00:00",
   "source": "garmin",
-  "stepGoal": 10000,
+  "stepGoal": 11650,
   "today": {
-    "steps": null,
-    "restingHeartRate": null,
+    "steps": 11736,
+    "restingHeartRate": 41,
     "bodyBattery": null,
     "sleepHours": null,
-    "stress": null,
-    "activeCalories": null,
-    "intensityMinutes": 0
+    "stress": 9,
+    "activeCalories": 613.0,
+    "intensityMinutes": 66
   },
   "week": [
     {
-      "date": "2026-11-27",
-      "steps": null,
-      "restingHeartRate": null,
-      "bodyBattery": null,
-      "sleepHours": null
-    },
-    {
       "date": "2026-11-28",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 7323,
+      "restingHeartRate": 42,
       "bodyBattery": null,
-      "sleepHours": null
+      "sleepHours": 9.7
     },
     {
       "date": "2026-11-29",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 7067,
+      "restingHeartRate": 43,
       "bodyBattery": null,
-      "sleepHours": null
+      "sleepHours": 10.1
     },
     {
       "date": "2026-11-30",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 13484,
+      "restingHeartRate": 47,
       "bodyBattery": null,
-      "sleepHours": null
+      "sleepHours": 8.8
     },
     {
       "date": "2026-12-01",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 12100,
+      "restingHeartRate": 45,
       "bodyBattery": null,
-      "sleepHours": null
+      "sleepHours": 6.8
     },
     {
       "date": "2026-12-02",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 15194,
+      "restingHeartRate": 46,
       "bodyBattery": null,
-      "sleepHours": null
+      "sleepHours": 9.9
     },
     {
       "date": "2026-12-03",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 13838,
+      "restingHeartRate": 42,
+      "bodyBattery": null,
+      "sleepHours": 8.0
+    },
+    {
+      "date": "2026-12-04",
+      "steps": 11736,
+      "restingHeartRate": 41,
       "bodyBattery": null,
       "sleepHours": null
     }
