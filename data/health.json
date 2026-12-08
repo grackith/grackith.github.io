@@ -1,31 +1,17 @@
 {
-  "updated": "2026-12-06T19:16:35+00:00",
+  "updated": "2026-12-08T00:31:52+00:00",
   "source": "garmin",
-  "stepGoal": 11920,
+  "stepGoal": 10000,
   "today": {
-    "steps": 9614,
-    "restingHeartRate": 48,
+    "steps": null,
+    "restingHeartRate": null,
     "bodyBattery": null,
     "sleepHours": null,
-    "stress": 81,
-    "activeCalories": 503.0,
-    "intensityMinutes": 45
+    "stress": null,
+    "activeCalories": null,
+    "intensityMinutes": 0
   },
   "week": [
-    {
-      "date": "2026-11-30",
-      "steps": 13484,
-      "restingHeartRate": 47,
-      "bodyBattery": null,
-      "sleepHours": 8.8
-    },
-    {
-      "date": "2026-12-01",
-      "steps": 12100,
-      "restingHeartRate": 45,
-      "bodyBattery": null,
-      "sleepHours": 6.8
-    },
     {
       "date": "2026-12-02",
       "steps": 15194,
@@ -56,6 +42,20 @@
     },
     {
       "date": "2026-12-06",
+      "steps": null,
+      "restingHeartRate": null,
+      "bodyBattery": null,
+      "sleepHours": null
+    },
+    {
+      "date": "2026-12-07",
+      "steps": null,
+      "restingHeartRate": null,
+      "bodyBattery": null,
+      "sleepHours": null
+    },
+    {
+      "date": "2026-12-08",
       "steps": null,
       "restingHeartRate": null,
       "bodyBattery": null,
