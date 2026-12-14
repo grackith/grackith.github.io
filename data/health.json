@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-13T02:56:02+00:00",
+  "updated": "2026-12-14T02:28:48+00:00",
   "source": "garmin",
-  "stepGoal": 10000,
+  "stepGoal": 10660,
   "today": {
-    "steps": null,
-    "restingHeartRate": null,
+    "steps": 7919,
+    "restingHeartRate": 39,
     "bodyBattery": null,
-    "sleepHours": null,
-    "stress": null,
-    "activeCalories": null,
-    "intensityMinutes": 0
+    "sleepHours": 9.7,
+    "stress": 6,
+    "activeCalories": 377.0,
+    "intensityMinutes": 43
   },
   "week": [
     {
-      "date": "2026-12-07",
-      "steps": null,
-      "restingHeartRate": null,
-      "bodyBattery": null,
-      "sleepHours": null
-    },
-    {
       "date": "2026-12-08",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 12298,
+      "restingHeartRate": 46,
       "bodyBattery": null,
-      "sleepHours": null
+      "sleepHours": 7.5
     },
     {
       "date": "2026-12-09",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 6450,
+      "restingHeartRate": 44,
       "bodyBattery": null,
-      "sleepHours": null
+      "sleepHours": 9.7
     },
     {
       "date": "2026-12-10",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 10317,
+      "restingHeartRate": 47,
       "bodyBattery": null,
-      "sleepHours": null
+      "sleepHours": 9.4
     },
     {
       "date": "2026-12-11",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 5524,
+      "restingHeartRate": 49,
       "bodyBattery": null,
       "sleepHours": null
     },
     {
       "date": "2026-12-12",
-      "steps": null,
-      "restingHeartRate": null,
+      "steps": 13393,
+      "restingHeartRate": 42,
       "bodyBattery": null,
-      "sleepHours": null
+      "sleepHours": 6.8
     },
     {
       "date": "2026-12-13",
+      "steps": 7919,
+      "restingHeartRate": 39,
+      "bodyBattery": null,
+      "sleepHours": 9.7
+    },
+    {
+      "date": "2026-12-14",
       "steps": null,
       "restingHeartRate": null,
       "bodyBattery": null,
