@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:17:54+00:00",
+  "updated": "2026-12-17T17:13:49+00:00",
   "source": "garmin",
   "stepGoal": 10000,
   "today": {
@@ -12,13 +12,6 @@
     "intensityMinutes": 0
   },
   "week": [
-    {
-      "date": "2026-12-10",
-      "steps": 10317,
-      "restingHeartRate": 47,
-      "bodyBattery": null,
-      "sleepHours": 9.4
-    },
     {
       "date": "2026-12-11",
       "steps": 5524,
@@ -56,6 +49,13 @@
     },
     {
       "date": "2026-12-16",
+      "steps": null,
+      "restingHeartRate": null,
+      "bodyBattery": null,
+      "sleepHours": null
+    },
+    {
+      "date": "2026-12-17",
       "steps": null,
       "restingHeartRate": null,
       "bodyBattery": null,
